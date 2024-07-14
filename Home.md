@@ -3,4 +3,4 @@
 
 * [Basics](./Basics)
 * [Modules](./Modules)
-* [Tips](./Extras/Tips.md)
+* [Tips](./Tips)
